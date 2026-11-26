@@ -1,7 +1,5 @@
 from database import Base, engine
-import app.models
 
-from app.models.user import User 
 print("Dropping all existing tables...")
 Base.metadata.drop_all(bind=engine)
 
